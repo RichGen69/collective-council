@@ -1,0 +1,142 @@
+{
+  "ok": true,
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-541c23c9-cf8a-4c16-ae25-e2629918453f/",
+  "duration_ms": 10310.480688,
+  "output_dir": "/home/hatch/workspace/ts-spaces/collective-council/audits/2026-12-03T21-18-32Z-709406425",
+  "nav_status": 200,
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/collective-council/audits/2026-12-03T21-18-32Z-709406425/screenshot.png",
+      "fullpage_screenshot_path": "/home/hatch/workspace/ts-spaces/collective-council/audits/2026-12-03T21-18-32Z-709406425/screenshot-full.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "screenshot_path": "/home/hatch/workspace/ts-spaces/collective-council/audits/2026-12-03T21-18-32Z-709406425/screenshot-mobile.png"
+    }
+  },
+  "targets": null,
+  "mobile_layout": {
+    "viewport_width": 390,
+    "scroll_width": 390,
+    "overflow_px": 0,
+    "widest_selector": null,
+    "verdict": "pass"
+  },
+  "horizontal_scrollers": [],
+  "unreachable_controls": {
+    "desktop": [],
+    "mobile": []
+  },
+  "clipped": {
+    "desktop": [],
+    "mobile": []
+  },
+  "images": {
+    "total": 5,
+    "broken": [],
+    "duplicate": [
+      {
+        "src": "https://artifact-capture.invalid/spaces/v2/hatch-audit-541c23c9-cf8a-4c16-ae25-e2629918453f/assets/emma.webp",
+        "count": 5
+      }
+    ],
+    "unstable": [],
+    "failed_requests": [],
+    "external_blocked": {
+      "count": 0,
+      "sample": []
+    },
+    "sample_urls": [
+      "https://artifact-capture.invalid/spaces/v2/hatch-audit-541c23c9-cf8a-4c16-ae25-e2629918453f/assets/emma.webp"
+    ],
+    "verdict": "pass"
+  },
+  "text_issues": [],
+  "console_errors": [],
+  "console_warnings": [],
+  "external_fetch_failures": 2,
+  "external_fetch_failure_samples": [
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap)",
+    "console.error: Failed to load resource: net::ERR_SOCKS_CONNECTION_FAILED (https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap)"
+  ],
+  "blocked_requests": [],
+  "external_requests": [
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap",
+      "method": "GET",
+      "resource_type": "stylesheet"
+    }
+  ],
+  "external_requests_dropped": 0,
+  "external_requests_dropped_data_bearing": 0,
+  "transport_ledger_active": true,
+  "egress_lockdown": true,
+  "transport_connections": [
+    {
+      "host": "artifact-capture.invalid",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 4060,
+      "bytes_down": 2487
+    },
+    {
+      "host": "fonts.googleapis.com",
+      "port": 443,
+      "connects": 2,
+      "bytes_up": 0,
+      "bytes_down": 0,
+      "policy_denied": true
+    }
+  ],
+  "transport_udp_attempts": 0,
+  "transport_overflow": 0,
+  "unexplained_transport_hosts": [],
+  "broken_assets": [],
+  "blocked_affordances": [],
+  "interactive_nodes": 1,
+  "aria_snapshot": "- region \"Freddy boot sequence\":\n  - heading \"F R E D D Y\" [level=2]\n  - text: \"[ WICK_CODE_ACTIVE // BUTLER_CORE_ONLINE ] [OK] Initializing neural synaptic pathways [OK] Calibrating doctrinal alignment (Wick Code) — attuned [OK] Mounting memory banks from encrypted sector [OK] Opening channel to the gateway mainframe [OK] Seating the four swarms — WICK OS · KERNEL · CREW · AQUARIUS [OK] Tidying tie knot, polishing the silverware [HUD] All systems operational. Welcome back. The Council awaits. 100% — SECURE CHANNEL\"\n  - button \"SKIP BOOT ▸\"",
+  "document_text": {
+    "path": "/home/hatch/workspace/ts-spaces/collective-council/audits/2026-12-03T21-18-32Z-709406425/document-text.txt",
+    "chars": 25255,
+    "truncated": false
+  },
+  "audit_session_id": "071ada13-19a2-4fb7-9b67-dddc15151f0c",
+  "readiness": {
+    "desktop": {
+      "settled": true,
+      "settle_ms": 556,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    },
+    "mobile": {
+      "settled": true,
+      "settle_ms": 682,
+      "in_flight": null,
+      "network_idle": true,
+      "retried": false
+    }
+  },
+  "color_scheme": {
+    "declared": "dark",
+    "media_dependent": null,
+    "dark_frame": false
+  },
+  "mobile_ms": 4532.625333,
+  "cold_launch_ms": 3969.186407,
+  "desktop_ms": 5260.362186,
+  "browser_launches": 1,
+  "audit_path": "shared-concurrent",
+  "diagnostics": {
+    "audit_path": "shared-concurrent",
+    "concurrent_ran": true,
+    "concurrent_desktop_retry": false,
+    "concurrent_mobile_retry": false,
+    "shared_launch_failed": false,
+    "nav_retries": 0,
+    "settle_retries": 0
+  }
+}

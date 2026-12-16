@@ -1,0 +1,8 @@
+{
+  "schema_version": "hatch.probe_ui_session.v1",
+  "socket": "/home/hatch/workspace/ts-spaces/collective-council/.harness/probe-ui/sock",
+  "slug": "collective-council",
+  "url": "https://artifact-capture.invalid/spaces/v2/hatch-audit-868386bf-f972-4429-bd51-31754873a930/",
+  "audit_session_id": "b21abbd4-0cc7-4f00-a695-c91266a2ca31",
+  "pid": 7765
+}
